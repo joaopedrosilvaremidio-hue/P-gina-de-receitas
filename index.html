@@ -4,63 +4,45 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#211d17">
-<meta name="description" content="Organize suas receitas em um só lugar. Acesso vitalício por R$ 19,90.">
-<title>Receitaria | Receitas organizadas</title>
+<meta name="description" content="Receitaria: suas receitas organizadas em um só lugar. Acesso vitalício por R$ 19,90.">
+<title>Receitaria | Suas receitas em um só lugar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#28231d;--muted:#766e62;--cream:#faf7f0;--paper:#fffefa;--red:#a7442b;--line:#e9e1d5}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(960px,calc(100% - 40px));margin:auto}
-header{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;font:800 23px 'Playfair Display',serif}.mark{display:grid;place-items:center;width:35px;height:35px;border-radius:50%;background:var(--red);color:white;font-size:17px}.header-link{font-size:13px;font-weight:700;color:var(--red)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:51px;padding:0 25px;border-radius:6px;background:var(--red);color:white;font-size:14px;font-weight:700}.btn:hover{background:#8e3824}
-.hero{padding:78px 0 72px;text-align:center}.eyebrow{color:var(--red);font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}.hero h1{max-width:730px;margin:17px auto 15px;font:800 clamp(40px,6vw,62px)/1.08 'Playfair Display',serif;letter-spacing:-1.4px}.hero h1 span{color:var(--red)}.hero-copy{max-width:560px;margin:0 auto;color:var(--muted);font-size:15px;line-height:1.75}.hero-actions{margin-top:25px}.hero-note{margin-top:12px;color:var(--muted);font-size:12px}
-.features{padding:48px 0 62px;border-top:1px solid var(--line)}.section-heading{text-align:center;margin:0 auto 27px}.section-heading h2{margin:10px 0 0;font:700 clamp(27px,4vw,35px)/1.2 'Playfair Display',serif}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{padding:22px;background:var(--paper);border:1px solid var(--line);border-radius:7px}.feature-icon{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#f4e9dc;color:var(--red);font-size:16px;font-weight:700}.feature h3{margin:13px 0 6px;font:700 18px 'Playfair Display',serif}.feature p{margin:0;color:var(--muted);font-size:13px;line-height:1.65}
-.offer{padding:62px 20px;background:var(--ink);color:#fffaf2;text-align:center}.offer .eyebrow{color:#d9b77e}.offer h2{max-width:560px;margin:13px auto 9px;font:700 clamp(30px,4vw,40px)/1.15 'Playfair Display',serif}.offer-intro{margin:0;color:#d0c7b9;font-size:14px}.price-card{width:min(100%,350px);margin:25px auto 0;padding:26px;background:var(--paper);color:var(--ink);border-radius:8px}.price-label{color:var(--red);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.price{margin:8px 0 3px;font:800 49px/1.1 'Playfair Display',serif}.price-detail{margin:0;color:var(--muted);font-size:13px}.price-card .btn{width:100%;margin-top:19px}.secure-note{margin:11px 0 0;color:var(--muted);font-size:11px}
-footer{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}footer .brand{font-size:19px}footer .mark{width:29px;height:29px;font-size:14px}footer p{margin:0;color:var(--muted);font-size:11px}
-@media(max-width:650px){.wrap{width:calc(100% - 36px)}header{height:66px}.brand{font-size:21px}.hero{padding:60px 0 54px}.hero h1{font-size:clamp(39px,10.5vw,52px)}.hero-copy{font-size:14px}.features{padding:40px 0 48px}.feature-grid{grid-template-columns:1fr;gap:10px}.feature{padding:18px}.feature h3{margin-top:10px}.offer{padding:50px 18px}.price-card{padding:23px 20px}footer{align-items:flex-start;flex-direction:column;gap:10px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(900px,calc(100% - 40px));margin:auto}
+header{height:74px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;font:800 24px 'Playfair Display',serif}.mark{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--red);color:white;font-size:17px}
+.hero{padding:88px 0 70px;text-align:center}.eyebrow{color:var(--red);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.hero h1{max-width:720px;margin:18px auto 16px;font:800 clamp(40px,6vw,64px)/1.08 'Playfair Display',serif;letter-spacing:-1.5px}.hero h1 span{color:var(--red)}.hero-copy{max-width:560px;margin:0 auto;color:var(--muted);font-size:16px;line-height:1.8}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:53px;padding:0 28px;border-radius:6px;background:var(--red);color:white;font-size:14px;font-weight:700}.btn:hover{background:#8e3824}.hero .btn{margin-top:28px}
+.offer{padding:64px 20px 70px;background:var(--ink);color:#fffaf2;text-align:center}.offer .eyebrow{color:#d9b77e}.offer h2{max-width:560px;margin:14px auto 10px;font:700 clamp(30px,4vw,42px)/1.15 'Playfair Display',serif}.offer-copy{margin:0;color:#d0c7b9;font-size:14px;line-height:1.7}.price-card{width:min(100%,360px);margin:28px auto 0;padding:29px;background:var(--paper);color:var(--ink);border-radius:8px}.price-label{color:var(--red);font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}.price{margin:9px 0 4px;font:800 52px/1.1 'Playfair Display',serif}.price-detail{margin:0;color:var(--muted);font-size:13px}.price-card .btn{width:100%;margin-top:21px}.note{margin:12px 0 0;color:var(--muted);font-size:11px}
+footer{padding:21px 0;color:var(--muted);font-size:11px;text-align:center}
+@media(max-width:600px){.wrap{width:calc(100% - 36px)}header{height:66px}.brand{font-size:22px}.hero{padding:68px 0 58px}.hero h1{font-size:clamp(39px,10.5vw,53px)}.hero-copy{font-size:14px}.offer{padding:52px 18px 58px}.price-card{padding:25px 21px}}
 </style>
 </head>
 <body>
 <header class="wrap">
-<a class="brand" href="#" aria-label="Receitaria - início"><span class="mark">✦</span>Receitaria</a>
-<a class="header-link" href="#oferta">Acesso vitalício</a>
+<a class="brand" href="#" aria-label="Receitaria"><span class="mark">✦</span>Receitaria</a>
 </header>
 <main>
 <section class="wrap hero">
 <div class="eyebrow">Mais praticidade na cozinha</div>
-<h1>Suas receitas organizadas. Seu dia a dia <span>mais simples.</span></h1>
-<p class="hero-copy">Encontre suas receitas em um só lugar. Consulte os ingredientes e acompanhe o modo de preparo sem complicação.</p>
-<div class="hero-actions"><a class="btn" href="#oferta">Quero acessar</a></div>
-<p class="hero-note">Pagamento único de R$ 19,90 · Acesso vitalício</p>
-</section>
-<section class="features">
-<div class="wrap">
-<div class="section-heading"><div class="eyebrow">Simples e organizado</div><h2>O essencial para cozinhar melhor</h2></div>
-<div class="feature-grid">
-<article class="feature"><div class="feature-icon">⌕</div><h3>Busca de receitas</h3><p>Encontre com facilidade a receita que deseja preparar.</p></article>
-<article class="feature"><div class="feature-icon">▦</div><h3>Categorias</h3><p>Receitas separadas para facilitar sua escolha.</p></article>
-<article class="feature"><div class="feature-icon">✓</div><h3>Ingredientes e preparo</h3><p>Consulte os ingredientes e acompanhe o modo de preparo.</p></article>
-</div>
-</div>
+<h1>Suas receitas em um só lugar. Cozinhar fica <span>mais simples.</span></h1>
+<p class="hero-copy">Encontre suas receitas com facilidade, consulte os ingredientes e acompanhe o modo de preparo. Tudo organizado para facilitar seu dia a dia na cozinha.</p>
+<a class="btn" href="#oferta">Quero conhecer</a>
 </section>
 <section class="offer" id="oferta">
 <div class="eyebrow">Acesso vitalício</div>
-<h2>Tenha suas receitas em um só lugar.</h2>
-<p class="offer-intro">Um pagamento. Sem mensalidade.</p>
+<h2>Comece a organizar suas receitas hoje.</h2>
+<p class="offer-copy">Um único pagamento para ter acesso à Receitaria.<br>Sem mensalidade.</p>
 <div class="price-card">
 <div class="price-label">Pagamento único</div>
 <div class="price">R$ 19,90</div>
 <p class="price-detail">Acesso vitalício à Receitaria.</p>
 <a class="btn" href="https://pay.kiwify.com.br/mQuloqd" target="_blank" rel="noopener noreferrer">Comprar agora</a>
-<p class="secure-note">Finalização da compra pelo checkout da Kiwify.</p>
+<p class="note">Compra realizada com segurança pelo checkout da Kiwify.</p>
 </div>
 </section>
 </main>
-<footer class="wrap">
-<a class="brand" href="#"><span class="mark">✦</span>Receitaria</a>
-<p>Receitas simples e fáceis de acompanhar.</p>
-</footer>
+<footer class="wrap">Receitaria · Receitas simples e organizadas.</footer>
 </body>
 </html>
