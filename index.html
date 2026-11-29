@@ -14,7 +14,9 @@
 *{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(900px,calc(100% - 40px));margin:auto}
 header{height:74px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;font:800 24px 'Playfair Display',serif}.mark{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--red);color:white;font-size:17px}
 .hero{padding:88px 0 70px;text-align:center}.eyebrow{color:var(--red);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.hero h1{max-width:720px;margin:18px auto 16px;font:800 clamp(40px,6vw,64px)/1.08 'Playfair Display',serif;letter-spacing:-1.5px}.hero h1 span{color:var(--red)}.hero-copy{max-width:560px;margin:0 auto;color:var(--muted);font-size:16px;line-height:1.8}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:53px;padding:0 28px;border-radius:6px;background:var(--red);color:white;font-size:14px;font-weight:700}.btn:hover{background:#8e3824}.hero .btn{margin-top:28px}
-.offer{padding:64px 20px 70px;background:var(--ink);color:#fffaf2;text-align:center}.offer .eyebrow{color:#d9b77e}.offer h2{max-width:560px;margin:14px auto 10px;font:700 clamp(30px,4vw,42px)/1.15 'Playfair Display',serif}.offer-copy{margin:0;color:#d0c7b9;font-size:14px;line-height:1.7}.price-card{width:min(100%,360px);margin:28px auto 0;padding:29px;background:var(--paper);color:var(--ink);border-radius:8px}.price-label{color:var(--red);font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}.price{margin:9px 0 4px;font:800 52px/1.1 'Playfair Display',serif}.price-detail{margin:0;color:var(--muted);font-size:13px}.price-card .btn{width:100%;margin-top:21px}.note{margin:12px 0 0;color:var(--muted);font-size:11px}
+.offer{padding:64px 20px 70px;background:var(--ink);color:#fffaf2;text-align:center}.offer .eyebrow{color:#d9b77e}.offer h2{max-width:560px;margin:14px auto 10px;font:700 clamp(30px,4vw,42px)/1.15 'Playfair Display',serif}.offer-copy{margin:0;color:#d0c7b9;font-size:14px;line-height:1.7}
+.faq{width:min(620px,100%);margin:30px auto 0;text-align:left}.faq h3{margin:0 0 14px;text-align:center;font:700 22px 'Playfair Display',serif;color:#fffaf2}.faq details{padding:14px 2px;border-bottom:1px solid #51483e}.faq summary{cursor:pointer;list-style:none;font-size:14px;font-weight:700;color:#fffaf2}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:'+';float:right;color:#d9b77e;font-size:18px}.faq details[open] summary:after{content:'−'}.faq p{margin:10px 0 0;color:#d0c7b9;font-size:13px;line-height:1.65}
+.price-card{width:min(100%,360px);margin:28px auto 0;padding:29px;background:var(--paper);color:var(--ink);border-radius:8px}.price-label{color:var(--red);font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}.price{margin:9px 0 4px;font:800 52px/1.1 'Playfair Display',serif}.price-detail{margin:0;color:var(--muted);font-size:13px}.price-card .btn{width:100%;margin-top:21px}.note{margin:12px 0 0;color:var(--muted);font-size:11px}
 footer{padding:21px 0;color:var(--muted);font-size:11px;text-align:center}
 @media(max-width:600px){.wrap{width:calc(100% - 36px)}header{height:66px}.brand{font-size:22px}.hero{padding:68px 0 58px}.hero h1{font-size:clamp(39px,10.5vw,53px)}.hero-copy{font-size:14px}.offer{padding:52px 18px 58px}.price-card{padding:25px 21px}}
 </style>
@@ -34,6 +36,13 @@ footer{padding:21px 0;color:var(--muted);font-size:11px;text-align:center}
 <div class="eyebrow">Acesso vitalício</div>
 <h2>Comece a organizar suas receitas hoje.</h2>
 <p class="offer-copy">Um único pagamento para ter acesso à Receitaria.<br>Sem mensalidade.</p>
+<div class="faq">
+<h3>Dúvidas comuns antes da compra</h3>
+<details><summary>Preciso pagar mensalidade?</summary><p>Não. Você paga uma única vez, sem cobranças mensais.</p></details>
+<details><summary>O acesso é vitalício?</summary><p>Sim. Com o pagamento único, você tem acesso vitalício à Receitaria.</p></details>
+<details><summary>O que posso fazer na Receitaria?</summary><p>Você pode encontrar receitas, consultar os ingredientes e acompanhar o modo de preparo em um só lugar.</p></details>
+<details><summary>Como faço para comprar?</summary><p>Clique em “Comprar agora” e finalize o pagamento pelo checkout seguro da Kiwify.</p></details>
+</div>
 <div class="price-card">
 <div class="price-label">Pagamento único</div>
 <div class="price">R$ 19,90</div>
